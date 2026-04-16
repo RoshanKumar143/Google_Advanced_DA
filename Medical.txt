@@ -1,0 +1,2 @@
+Module 2 end: In health care consulting analyze vast amounts of medical records data to help recommend treatments for patients with severe illnesses.
+in order for me to understand what type of treatment a patient took for which illness, the side effects they experienced and whether the treatment worked I had to merge hundreds of tables together. Once I did, it was incredibly easy for me to compare and contrast the different types of treatments taken and its impact on each patient.
